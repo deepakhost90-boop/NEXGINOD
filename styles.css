@@ -24,8 +24,7 @@ img { display: block; width: 100%; height: auto; }
 .header-inner, .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 78px; }
 .brand { display: inline-flex; gap: 12px; align-items: center; text-decoration: none; font-size: 17px; font-weight: 800; letter-spacing: .05em; line-height: 1; }
 .brand small { display: block; margin-top: 5px; font-size: 9px; letter-spacing: .24em; }
-.logo { width: 34px; height: 31px; display: grid; color: var(--rust); }
-.logo i { background: currentColor; clip-path: polygon(0 100%, 14% 0, 34% 0, 68% 61%, 81% 0, 100% 0, 84% 100%, 64% 100%, 30% 39%, 20% 100%); }
+.logo { width: 36px; height: 42px; color: #090909; }
 nav { display: flex; align-items: center; gap: clamp(15px, 3vw, 35px); font-size: .9rem; }
 nav a { text-decoration: none; }
 nav a:hover, a.text-link:hover { text-decoration: underline; }
@@ -86,7 +85,7 @@ figcaption { margin-top: 8px; font-size: .78rem; color: var(--muted); }
 .form-status { margin: 12px 0 0; }
 .form-status:empty { margin: 0; }
 .footer { background: #28231f; color: var(--cream); }
-.footer .logo { color: #efa88c; }
+.footer .logo { color: var(--cream); }
 .footer p { margin: 0; font-size: .875rem; }
 @media (max-width: 850px) {
   .card { grid-template-columns: 34px 1fr 1fr; }

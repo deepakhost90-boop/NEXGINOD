@@ -12,7 +12,6 @@ form.addEventListener('submit', (event) => {
     '',
     `Name: ${details.get('name')}`,
     `Email: ${details.get('email')}`,
-    `Mobile: ${details.get('mobile').trim()}`,
     `Company: ${details.get('company')}`,
     `Service: ${details.get('service')}`,
     '',

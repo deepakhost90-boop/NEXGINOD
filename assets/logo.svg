@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140">
+  <title>NEXGINOD Technologies</title>
+  <g id="mark">
+    <path fill="#ff5000" d="M0 37 60 0l60 37-20 12-40-26-27 16 9 5-21 12ZM0 117l21-12 19 12v23Zm60-20 40 24-19 12-21-13Z"/>
+    <path fill="currentColor" d="M0 37l21 12v56L0 117Zm21 12 17-8 42 25v21L40 63v57l-19-12Zm19 36 20 12v31l-20 12Zm60-37 20-11v72l-20 12-55-33V66l55 33Z"/>
+  </g>
+</svg>

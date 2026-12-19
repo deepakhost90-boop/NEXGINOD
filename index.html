@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="NEXGINOD Technologies is a Noida-based technology company offering web development, CRM and ERP solutions, mobile apps and project management.">
   <meta name="theme-color" content="#f8f2e9">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <title>NEXGINOD Technologies | Technology Solutions in Noida</title>
   <link rel="stylesheet" href="styles.css">
   <script src="contact.js" defer></script>
@@ -14,7 +15,7 @@
   <header class="header" id="home">
     <div class="shell header-inner">
       <a class="brand" href="./" aria-label="NEXGINOD Technologies home">
-        <span class="logo" aria-hidden="true"><i></i></span>
+        <svg class="logo" viewBox="0 0 120 140" aria-hidden="true"><use href="assets/logo.svg#mark"></use></svg>
         <span>NEXGINOD <small>TECHNOLOGIES</small></span>
       </a>
       <nav aria-label="Main navigation">
@@ -165,14 +166,12 @@
           <p>Tell us what you need and when you’d like to start. If you’re updating an existing website or system, you can include a link.</p>
           <ul class="contact-links">
             <li><a id="contact-email" href="mailto:info@nexginod.com">info@nexginod.com</a></li>
-            <li><a href="tel:+919654748725">+91 9654748725</a></li>
           </ul>
         </div>
         <form class="contact-form" id="contact-form" method="post" aria-describedby="contact-note">
           <div class="form-grid">
             <label>Full name <input name="name" autocomplete="name" maxlength="120" required></label>
             <label>Email address <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
-            <label>Mobile number <input name="mobile" type="tel" autocomplete="tel" maxlength="40"></label>
             <label>Company <input name="company" autocomplete="organization" maxlength="150"></label>
             <label>Service
               <select name="service" required>
@@ -197,7 +196,7 @@
   </main>
   <footer class="footer">
     <div class="shell footer-inner">
-      <a class="brand" href="./" aria-label="NEXGINOD Technologies home"><span class="logo" aria-hidden="true"><i></i></span><span>NEXGINOD <small>TECHNOLOGIES</small></span></a>
+      <a class="brand" href="./" aria-label="NEXGINOD Technologies home"><svg class="logo" viewBox="0 0 120 140" aria-hidden="true"><use href="assets/logo.svg#mark"></use></svg><span>NEXGINOD <small>TECHNOLOGIES</small></span></a>
       <p>Transforming ideas into digital solutions.</p>
     </div>
   </footer>
